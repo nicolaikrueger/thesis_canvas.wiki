@@ -1,3 +1,4 @@
+![Thesis Canvas Preview](https://github.com/nicolaikrueger/thesis_canvas/blob/main/Thesis%20Design%20Canvas%20-%20Business%20School%20Edition.jpg?raw=true)
 # Welcome to the Thesis Canvas
 
 ## What this project is about
